@@ -1,0 +1,26 @@
+name: aethercrypt_frameforge
+description: The Aethercrypt: Frameforge — local-first creative video editor.
+publish_to: 'none'
+version: 0.3.0+3
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^10.3.7
+  video_player: ^2.10.0
+  path_provider: ^2.1.5
+  ffmpeg_kit_flutter_new_video: ^4.0.0
+  shared_preferences: ^2.5.3
+  path: ^1.9.1
+  uuid: ^4.5.1
+  package_info_plus: ^8.3.1
+  http: ^1.2.2
+  url_launcher: ^6.3.1
+  image: ^4.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
